@@ -1,3 +1,5 @@
+<p align="right">🇬🇧 English · <a href="README.es.md">🇪🇸 Español</a></p>
+
 <h1 align="center">Hi, I'm Lorenzo Ferrer de Oya 👋</h1>
 
 <p align="center">
@@ -8,6 +10,11 @@
 
 <p align="center">
   📍 Madrid, Spain &nbsp;·&nbsp; 🎓 Final-year Data Science &amp; AI Engineering student &nbsp;·&nbsp; 💼 ex-Data Science &amp; AI Intern @ Bimba y Lola
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/lorenzo-ferrer-de-oya"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/lorenzofdo?tab=repositories"><img src="https://img.shields.io/badge/Repositories-1f2937?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 </p>
 
 ---
