@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Data pipeline: ingest, transform, model, serve">
+  <defs>
+    <path id="flow" d="M 150 55 H 1050"/>
+  </defs>
+  <style>
+    .lbl { font: 600 15px 'Consolas', 'SFMono-Regular', Menlo, monospace; fill: #e6edf3; letter-spacing: 1px; }
+    .sm  { font: 400 12px 'Consolas', 'SFMono-Regular', Menlo, monospace; fill: #8b949e; }
+    .node { animation: glow 3.2s ease-in-out infinite; }
+    .n2 { animation-delay: .8s } .n3 { animation-delay: 1.6s } .n4 { animation-delay: 2.4s }
+    @keyframes glow { 0%, 100% { stroke: #30363d } 25% { stroke: #22c55e } }
+  </style>
+
+  <use href="#flow" stroke="#30363d" stroke-width="3" stroke-dasharray="6 6"/>
+
+  <g>
+    <circle r="5" fill="#22c55e"><animateMotion dur="3.2s" repeatCount="indefinite"><mpath href="#flow"/></animateMotion></circle>
+    <circle r="5" fill="#38bdf8"><animateMotion dur="3.2s" begin="1.07s" repeatCount="indefinite"><mpath href="#flow"/></animateMotion></circle>
+    <circle r="5" fill="#facc15"><animateMotion dur="3.2s" begin="2.13s" repeatCount="indefinite"><mpath href="#flow"/></animateMotion></circle>
+  </g>
+
+  <g transform="translate(150 55)"><rect class="node" x="-80" y="-30" width="160" height="60" rx="12" fill="#161b22" stroke-width="2"/><text class="lbl" text-anchor="middle" y="-2">INGEST</text><text class="sm" text-anchor="middle" y="16">Kafka · scraping</text></g>
+  <g transform="translate(450 55)"><rect class="node n2" x="-80" y="-30" width="160" height="60" rx="12" fill="#161b22" stroke-width="2"/><text class="lbl" text-anchor="middle" y="-2">TRANSFORM</text><text class="sm" text-anchor="middle" y="16">PySpark · Fabric</text></g>
+  <g transform="translate(750 55)"><rect class="node n3" x="-80" y="-30" width="160" height="60" rx="12" fill="#161b22" stroke-width="2"/><text class="lbl" text-anchor="middle" y="-2">MODEL</text><text class="sm" text-anchor="middle" y="16">ML · DL · CV</text></g>
+  <g transform="translate(1050 55)"><rect class="node n4" x="-80" y="-30" width="160" height="60" rx="12" fill="#161b22" stroke-width="2"/><text class="lbl" text-anchor="middle" y="-2">SERVE</text><text class="sm" text-anchor="middle" y="16">Power BI · API · Pi</text></g>
+</svg>

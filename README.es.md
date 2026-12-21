@@ -1,6 +1,8 @@
 <p align="right"><a href="README.md">🇬🇧 English</a> · 🇪🇸 Español</p>
 
-<h1 align="center">Hola, soy Lorenzo Ferrer de Oya 👋</h1>
+<p align="center">
+  <img src="assets/banner.svg" alt="Lorenzo Ferrer de Oya" width="100%" />
+</p>
 
 <p align="center">
   <a href="https://github.com/lorenzofdo">
@@ -15,6 +17,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/lorenzo-ferrer-de-oya"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/lorenzofdo?tab=repositories"><img src="https://img.shields.io/badge/Repositorios-1f2937?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios" /></a>
+  <img src="https://komarev.com/ghpvc/?username=lorenzofdo&style=for-the-badge&color=22c55e&label=visitas" alt="visitas" />
 </p>
 
 ---
@@ -34,6 +37,10 @@ $ ./pipeline status
 [ OK ] despliegue     Power BI, APIs REST, Docker, IA embarcada en una Raspberry Pi
 [RUN ] aprendiendo    NLP · computación cuántica · salud digital
 ```
+
+<p align="center">
+  <img src="assets/pipeline.svg" alt="pipeline" width="100%" />
+</p>
 
 ## 💼 Experiencia
 
@@ -119,6 +126,24 @@ Mi **proyecto final de la asignatura de Robótica y Automatización**, diseñado
 - **Medir antes de ajustar.** Los datos mandan sobre la intuición, ya sea en un dashboard o en los sensores de un robot.
 - **Construir el pipeline completo.** Desde la ingesta y el modelo hasta el dashboard, la API o el dispositivo donde se usa el resultado.
 - **Que todo sea trazable.** Validación, gobierno del dato y pruebas, para que otros puedan fiarse del trabajo y reutilizarlo.
+
+## 📊 Actividad en GitHub
+
+<p align="center">
+  <img src="profile-3d-contrib/profile-night-green.svg" alt="Gráfico 3D de contribuciones" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=lorenzofdo&theme=github-dark-blue&hide_border=true&background=0D1117&ring=22C55E&fire=22C55E&currStreakLabel=22C55E" alt="Racha en GitHub" />
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-snake/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile-snake/snake-light.svg" />
+  <img alt="Serpiente comiéndose mis contribuciones" src="profile-snake/snake-dark.svg" width="100%" />
+</picture>
+
+<sub>El gráfico 3D y la serpiente que se come mis contribuciones se regeneran cada día con una GitHub Action.</sub>
 
 ---
 

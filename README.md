@@ -1,6 +1,8 @@
 <p align="right">🇬🇧 English · <a href="README.es.md">🇪🇸 Español</a></p>
 
-<h1 align="center">Hi, I'm Lorenzo Ferrer de Oya 👋</h1>
+<p align="center">
+  <img src="assets/banner.svg" alt="Lorenzo Ferrer de Oya" width="100%" />
+</p>
 
 <p align="center">
   <a href="https://github.com/lorenzofdo">
@@ -15,6 +17,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/lorenzo-ferrer-de-oya"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/lorenzofdo?tab=repositories"><img src="https://img.shields.io/badge/Repositories-1f2937?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+  <img src="https://komarev.com/ghpvc/?username=lorenzofdo&style=for-the-badge&color=22c55e&label=profile+views" alt="profile+views" />
 </p>
 
 ---
@@ -34,6 +37,10 @@ $ ./pipeline status
 [ OK ] serve       Power BI, REST APIs, Docker, edge AI on a Raspberry Pi
 [RUN ] learning    NLP · Quantum Computing · digital health
 ```
+
+<p align="center">
+  <img src="assets/pipeline.svg" alt="pipeline" width="100%" />
+</p>
 
 ## 💼 Experience
 
@@ -119,6 +126,24 @@ My **final project for the Robotics & Automation course**, which I designed and 
 - **Measure before tuning.** Data beats intuition, whether in a dashboard or on a robot's sensors.
 - **Build the whole pipeline.** From ingestion and modelling to the dashboard, API or device where the result is used.
 - **Make it traceable.** Validation, governance and tests, so others can trust and reuse the work.
+
+## 📊 GitHub activity
+
+<p align="center">
+  <img src="profile-3d-contrib/profile-night-green.svg" alt="3D contribution graph" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=lorenzofdo&theme=github-dark-blue&hide_border=true&background=0D1117&ring=22C55E&fire=22C55E&currStreakLabel=22C55E" alt="GitHub streak" />
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-snake/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile-snake/snake-light.svg" />
+  <img alt="Snake eating my contributions" src="profile-snake/snake-dark.svg" width="100%" />
+</picture>
+
+<sub>The 3D graph and the snake eating my contributions are regenerated every day by a GitHub Action.</sub>
 
 ---
 
