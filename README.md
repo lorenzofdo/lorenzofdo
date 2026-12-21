@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/lorenzofdo">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=22C55E&center=true&vCenter=true&width=700&lines=Applied+AI+%C2%B7+Machine+Learning+%C2%B7+Automation;Neural+networks+%C2%B7+Transformers+%C2%B7+NLP;Microsoft+Fabric+%C2%B7+PySpark+%C2%B7+Power+BI;MLOps%3A+Docker+%C2%B7+CI%2FCD+%C2%B7+reproducible+pipelines" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=22C55E&center=true&vCenter=true&width=700&lines=Applied+AI+%C2%B7+Machine+Learning+%C2%B7+Automation;Computer+Vision+%C2%B7+CNNs+%C2%B7+Transfer+learning;Neural+networks+%C2%B7+Transformers+%C2%B7+NLP;Microsoft+Fabric+%C2%B7+PySpark+%C2%B7+Power+BI;MLOps%3A+Docker+%C2%B7+CI%2FCD+%C2%B7+reproducible+pipelines" alt="Typing intro" />
   </a>
 </p>
 
@@ -27,13 +27,14 @@ $ whoami --verbose
 name        Lorenzo Ferrer de Oya
 degree      B.Sc. Data Science & AI Engineering · Universidad Alfonso X el Sabio (2023–2027)
 background  Telecommunications Engineering · Universidad Politécnica de Madrid (2021–2023)
-focus       applied AI · machine learning · deep learning · automation · data engineering
+focus       applied AI · machine learning · deep learning · computer vision · automation
 languages   Spanish (native) · English (B2)
 
 $ ./pipeline status
 [ OK ] ingest      ETL/ELT, medallion architecture, Kafka batch + streaming
 [ OK ] transform   Python, PySpark, SQL, Pandas
-[ OK ] model       boosting, time series, neural networks, CNNs, transformers
+[ OK ] model       boosting, time series, neural networks, transformers
+[ OK ] vision      CNNs, transfer learning, segmentation, on-device inference
 [ OK ] automate    AI insights, KPI-change detection, automated reporting
 [ OK ] ship        Docker, CI/CD, model versioning, Power BI, REST APIs
 [RUN ] learning    NLP · LLM agents · Quantum Computing · digital health
@@ -60,7 +61,7 @@ $ ./pipeline status
 | | |
 |---|---|
 | **🤖 Applied AI & automation**<br/>Natural-language access to data, insight generation, automated reporting and alerting, AI prototyping on Azure AI Foundry. | **📈 Machine learning**<br/>Classification, regression, clustering, gradient boosting, time series, feature engineering and model evaluation. |
-| **🧬 Deep learning**<br/>Neural networks, CNNs and transfer learning, transformers and NLP, computer vision with Grad-CAM explainability. | **⚙️ Data engineering & MLOps**<br/>Microsoft Fabric, ETL/ELT, Kafka and Spark streaming, Docker, CI/CD, reproducible pipelines and model versioning. |
+| **🧬 Deep learning & computer vision**<br/>Neural networks and transformers; image classification with CNNs and transfer learning (VGG16, EfficientNet, MobileNetV2), medical image segmentation, OpenCV, Grad-CAM explainability and INT8 models running on-device. | **⚙️ Data engineering & MLOps**<br/>Microsoft Fabric, ETL/ELT, Kafka and Spark streaming, Docker, CI/CD, reproducible pipelines and model versioning. |
 
 ## ⭐ Featured projects
 

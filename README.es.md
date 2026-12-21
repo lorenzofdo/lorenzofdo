@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/lorenzofdo">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=22C55E&center=true&vCenter=true&width=700&lines=IA+aplicada+%C2%B7+Machine+Learning+%C2%B7+Automatizaci%C3%B3n;Redes+neuronales+%C2%B7+Transformers+%C2%B7+NLP;Microsoft+Fabric+%C2%B7+PySpark+%C2%B7+Power+BI;MLOps%3A+Docker+%C2%B7+CI%2FCD+%C2%B7+pipelines+reproducibles" alt="Presentación animada" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=22C55E&center=true&vCenter=true&width=700&lines=IA+aplicada+%C2%B7+Machine+Learning+%C2%B7+Automatizaci%C3%B3n;Visi%C3%B3n+artificial+%C2%B7+CNN+%C2%B7+Transfer+learning;Redes+neuronales+%C2%B7+Transformers+%C2%B7+NLP;Microsoft+Fabric+%C2%B7+PySpark+%C2%B7+Power+BI;MLOps%3A+Docker+%C2%B7+CI%2FCD+%C2%B7+pipelines+reproducibles" alt="Presentación animada" />
   </a>
 </p>
 
@@ -27,13 +27,14 @@ $ whoami --verbose
 nombre      Lorenzo Ferrer de Oya
 grado       Ingeniería en Ciencia de Datos e IA · Universidad Alfonso X el Sabio (2023–2027)
 antes       Ingeniería de Telecomunicación · Universidad Politécnica de Madrid (2021–2023)
-enfoque     IA aplicada · machine learning · deep learning · automatización · ingeniería de datos
+enfoque     IA aplicada · machine learning · deep learning · visión artificial · automatización
 idiomas     español (nativo) · inglés (B2)
 
 $ ./pipeline status
 [ OK ] ingesta        ETL/ELT, arquitectura medallion, Kafka batch + streaming
 [ OK ] transformación Python, PySpark, SQL, Pandas
-[ OK ] modelado       boosting, series temporales, redes neuronales, CNN, transformers
+[ OK ] modelado       boosting, series temporales, redes neuronales, transformers
+[ OK ] visión         CNN, transfer learning, segmentación, inferencia en el dispositivo
 [ OK ] automatización insights con IA, detección de cambios en KPI, informes automáticos
 [ OK ] despliegue     Docker, CI/CD, versionado de modelos, Power BI, APIs REST
 [RUN ] aprendiendo    NLP · agentes LLM · computación cuántica · salud digital
@@ -60,7 +61,7 @@ $ ./pipeline status
 | | |
 |---|---|
 | **🤖 IA aplicada y automatización**<br/>Consulta de datos en lenguaje natural, generación de insights, informes y alertas automáticos, prototipos de IA en Azure AI Foundry. | **📈 Machine learning**<br/>Clasificación, regresión, clustering, gradient boosting, series temporales, feature engineering y evaluación de modelos. |
-| **🧬 Deep learning**<br/>Redes neuronales, CNN y transfer learning, transformers y NLP, visión por computador con explicabilidad Grad-CAM. | **⚙️ Ingeniería de datos y MLOps**<br/>Microsoft Fabric, ETL/ELT, streaming con Kafka y Spark, Docker, CI/CD, pipelines reproducibles y versionado de modelos. |
+| **🧬 Deep learning y visión artificial**<br/>Redes neuronales y transformers; clasificación de imágenes con CNN y transfer learning (VGG16, EfficientNet, MobileNetV2), segmentación de imágenes médicas, OpenCV, explicabilidad con Grad-CAM y modelos INT8 ejecutándose en el dispositivo. | **⚙️ Ingeniería de datos y MLOps**<br/>Microsoft Fabric, ETL/ELT, streaming con Kafka y Spark, Docker, CI/CD, pipelines reproducibles y versionado de modelos. |
 
 ## ⭐ Proyectos destacados
 

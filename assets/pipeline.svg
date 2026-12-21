@@ -20,6 +20,6 @@
 
   <g transform="translate(150 55)"><rect class="node" x="-80" y="-30" width="160" height="60" rx="12" fill="#161b22" stroke-width="2"/><text class="lbl" text-anchor="middle" y="-2">INGEST</text><text class="sm" text-anchor="middle" y="16">Kafka · scraping</text></g>
   <g transform="translate(450 55)"><rect class="node n2" x="-80" y="-30" width="160" height="60" rx="12" fill="#161b22" stroke-width="2"/><text class="lbl" text-anchor="middle" y="-2">TRANSFORM</text><text class="sm" text-anchor="middle" y="16">PySpark · Fabric</text></g>
-  <g transform="translate(750 55)"><rect class="node n3" x="-80" y="-30" width="160" height="60" rx="12" fill="#161b22" stroke-width="2"/><text class="lbl" text-anchor="middle" y="-2">MODEL</text><text class="sm" text-anchor="middle" y="16">ML · DL · NLP</text></g>
+  <g transform="translate(750 55)"><rect class="node n3" x="-80" y="-30" width="160" height="60" rx="12" fill="#161b22" stroke-width="2"/><text class="lbl" text-anchor="middle" y="-2">MODEL</text><text class="sm" text-anchor="middle" y="16">ML · CV · NLP</text></g>
   <g transform="translate(1050 55)"><rect class="node n4" x="-80" y="-30" width="160" height="60" rx="12" fill="#161b22" stroke-width="2"/><text class="lbl" text-anchor="middle" y="-2">SERVE</text><text class="sm" text-anchor="middle" y="16">BI · APIs · Docker</text></g>
 </svg>
