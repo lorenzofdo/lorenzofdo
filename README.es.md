@@ -33,11 +33,11 @@ idiomas     español (nativo) · inglés (B2)
 $ ./pipeline status
 [ OK ] ingesta        ETL/ELT, arquitectura medallion, Kafka batch + streaming
 [ OK ] transformación Python, PySpark, SQL, Pandas
-[ OK ] modelado       boosting, series temporales, redes neuronales, transformers
+[ OK ] modelado       boosting, series temporales, redes neuronales, transformers, NLP
 [ OK ] visión         CNN, transfer learning, segmentación, inferencia en el dispositivo
 [ OK ] automatización insights con IA, detección de cambios en KPI, informes automáticos
 [ OK ] despliegue     Docker, CI/CD, versionado de modelos, Power BI, APIs REST
-[RUN ] aprendiendo    NLP · agentes LLM · computación cuántica · salud digital
+[RUN ] aprendiendo    agentes LLM · computación cuántica · salud digital
 ```
 
 <p align="center">
@@ -67,9 +67,12 @@ $ ./pipeline status
 
 | Proyecto | Qué demuestra | Stack |
 |---|---|---|
-| [**Predicción de cancelaciones de hotel**](https://github.com/lorenzofdo/hotel-cancellation-prediction-xgboost) | ML supervisado de extremo a extremo: feature engineering, validación cruzada, gradient boosting e **inferencia en Docker** | XGBoost · scikit-learn · Docker |
-| [**Caballo o humano: CNN y transfer learning**](https://github.com/lorenzofdo/horse-vs-human-cnn-transfer-learning) | CNN desde cero frente a VGG16 / EfficientNet, interpretabilidad con **Grad-CAM** y umbrales sensibles al coste | TensorFlow · Keras |
+| [**Sentimiento multilingüe en tuits con XLM-T**](https://github.com/lorenzofdo/multilingual-tweet-sentiment-xlmt) | Líneas base → TF-IDF → embeddings multilingües → **XLM-T ajustado** sobre tuits en español e inglés, con transferencia entre idiomas y bootstrap pareado (macro-F1 0,687 ES / 0,680 EN) | PyTorch · Transformers · Sentence-Transformers |
+| [**Robot de inspección de residuos con IA embarcada**](https://github.com/lorenzofdo/robot-Picar-X) | Proyecto final de Robótica: clasificador de residuos **MobileNetV2 INT8** en el propio robot, API multimodal y panel web en una Raspberry Pi 5, con tests y CI | TFLite · Raspberry Pi · Python |
+| [**Predicción de malas reseñas en Olist**](https://github.com/lorenzofdo/olist-bad-review-prediction) | ML **sin fuga de datos** en el momento de aprobar el pedido, umbral según beneficio y dashboard en **Streamlit**: el 10 % de pedidos más arriesgados recoge el 22,7 % de las malas reseñas | XGBoost · LightGBM · Streamlit |
 | [**Ocupación de salas en tiempo real**](https://github.com/lorenzofdo/room-occupancy-streaming-prediction) | Random Forest sobre 1 millón de registros IoT servido **en tiempo real** con Kafka + Spark Structured Streaming y dashboard en vivo | Kafka · Spark · Docker |
+| [**Caballo o humano: CNN y transfer learning**](https://github.com/lorenzofdo/horse-vs-human-cnn-transfer-learning) | CNN desde cero frente a VGG16 / EfficientNet, interpretabilidad con **Grad-CAM** y umbrales sensibles al coste | TensorFlow · Keras |
+| [**Microservicios cloud-native para e-commerce**](https://github.com/lorenzofdo/cloud-native-ecommerce-microservices) | Seis servicios orientados a eventos con una saga sobre RabbitMQ, manifiestos de **Kubernetes** con autoescalado, Prometheus/Grafana y CI/CD | Node.js · RabbitMQ · Kubernetes |
 
 <details>
 <summary><b>Más proyectos</b></summary>
@@ -77,8 +80,10 @@ $ ./pipeline status
 
 | Área | Proyecto | Qué hace |
 |---|---|---|
-| 🤖 IA embarcada | [robot-Picar-X](https://github.com/lorenzofdo/robot-Picar-X) | Proyecto final de Robótica: clasificador de residuos MobileNetV2 INT8 en el propio robot, API multimodal y panel web en una Raspberry Pi 5 |
-| 🩻 Visión por computador | [watershed-medical-image-segmentation](https://github.com/lorenzofdo/watershed-medical-image-segmentation) | Segmentación de imágenes médicas con watershed |
+| 📈 Machine Learning | [hotel-cancellation-prediction-xgboost](https://github.com/lorenzofdo/hotel-cancellation-prediction-xgboost) | Pipeline supervisado con feature engineering, validación cruzada e inferencia de XGBoost **en Docker** |
+| 🍎 Visión por computador | [fruit-classification-classical-cv](https://github.com/lorenzofdo/fruit-classification-classical-cv) | HOG, bolsa de palabras visuales y MobileNetV2 para clasificar fruta; HOG + SVM llega al 97,3 % de exactitud |
+| 🩻 Visión por computador | [watershed-medical-image-segmentation](https://github.com/lorenzofdo/watershed-medical-image-segmentation) | Segmentación de radiografías de tórax con watershed, comparada con Otsu, umbral adaptativo, Canny y K-Means |
+| 🔎 Detección de anomalías | [credit-card-fraud-dbscan](https://github.com/lorenzofdo/credit-card-fraud-dbscan) | Detección de fraude no supervisada comparando K-Means, clustering jerárquico y un DBSCAN ajustado |
 | 🗂️ Ingeniería de datos | [stock-market-data-scraping](https://github.com/lorenzofdo/stock-market-data-scraping) | Scraping, integración y ranking de datos bursátiles de EE. UU. |
 | 🌐 Full-stack | [gamestation-mongodb-analytics](https://github.com/lorenzofdo/gamestation-mongodb-analytics) | React + Flask + MongoDB Atlas, con autenticación JWT y analítica con agregaciones |
 | 🌐 Full-stack | [educational-platform-fullstack](https://github.com/lorenzofdo/educational-platform-fullstack) | FastAPI / Flask + SQL con acceso por roles |
@@ -89,7 +94,7 @@ $ ./pipeline status
 ## 🛠️ Herramientas
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn,opencv,docker,githubactions,kafka,fastapi,postgres,mongodb,azure,git,linux&perline=13" alt="Tecnologías" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,docker,kubernetes,githubactions,kafka,fastapi,postgres,mongodb,azure,git,linux&perline=15" alt="Tecnologías" />
 </p>
 
 <p align="center">
