@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-light.svg",
+  "backgroundColor": "#ffffff",
+  "foregroundColor": "#0e0e10",
+  "strongColor": "#f0402f",
+  "weakColor": "#6a6a70",
+  "radarColor": "#ff7a2f",
+  "growingAnimation": true,
+  "contribColors": [
+    "#e6e6e2",
+    "#ffd27a",
+    "#ff9a2f",
+    "#f0402f",
+    "#7a35d6"
+  ]
+}

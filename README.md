@@ -1,131 +1,170 @@
-<p align="right">🇬🇧 English · <a href="README.es.md">🇪🇸 Español</a></p>
+<p align="right"><a href="README.es.md">Español</a></p>
 
-<p align="center">
-  <img src="assets/banner.svg" alt="Lorenzo Ferrer de Oya" width="100%" />
-</p>
+<a href="https://lorenzofdo.pages.dev/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-en-dark.svg"><img src="assets/hero-en-light.svg" alt="Lorenzo Ferrer de Oya. Data science and AI, Madrid." width="100%"></picture></a>
 
-<p align="center">
-  <a href="https://github.com/lorenzofdo">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=22C55E&center=true&vCenter=true&width=700&lines=Applied+AI+%C2%B7+Machine+Learning+%C2%B7+Automation;Computer+Vision+%C2%B7+CNNs+%C2%B7+Transfer+learning;Neural+networks+%C2%B7+Transformers+%C2%B7+NLP;Microsoft+Fabric+%C2%B7+PySpark+%C2%B7+Power+BI;MLOps%3A+Docker+%C2%B7+CI%2FCD+%C2%B7+reproducible+pipelines" alt="Typing intro" />
-  </a>
-</p>
+<a href="https://lorenzofdo.pages.dev/en/"><img src="assets/web-en.svg" alt="Step into my website: lorenzofdo.pages.dev" width="100%"></a>
 
-<p align="center">
-  📍 Madrid, Spain &nbsp;·&nbsp; 🎓 Final-year Data Science &amp; AI Engineering student &nbsp;·&nbsp; 💼 ex-Data Science &amp; AI Intern @ Bimba y Lola
-</p>
+<a href="https://www.linkedin.com/in/lorenzo-ferrer-de-oya"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-en-dark.svg"><img src="assets/linkedin-en-light.svg" alt="Write to me on LinkedIn" height="46"></picture></a>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/lorenzo-ferrer-de-oya"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/lorenzofdo?tab=repositories"><img src="https://img.shields.io/badge/Repositories-1f2937?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
-  <img src="https://komarev.com/ghpvc/?username=lorenzofdo&style=for-the-badge&color=22c55e&label=profile+views" alt="profile views" />
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cat-dark.svg"><img src="assets/cat-light.svg" alt="" align="right" width="130"></picture>
 
----
+## I teach machines to see patterns. And I get suspicious when they are right too often.
 
-```text
-$ whoami --verbose
-name        Lorenzo Ferrer de Oya
-degree      B.Sc. Data Science & AI Engineering · Universidad Alfonso X el Sabio (2023–2027)
-background  Telecommunications Engineering · Universidad Politécnica de Madrid (2021–2023)
-focus       applied AI · machine learning · deep learning · computer vision · automation
-languages   Spanish (native) · English (B2)
+I began in Telecommunications Engineering at the Technical University of Madrid. Two years later I switched to Data Science and AI Engineering at Universidad Alfonso X el Sabio. I am now in my final year.
 
-$ ./pipeline status
-[ OK ] ingest      ETL/ELT, medallion architecture, Kafka batch + streaming
-[ OK ] transform   Python, PySpark, SQL, Pandas
-[ OK ] model       boosting, time series, neural networks, transformers, NLP
-[ OK ] vision      CNNs, transfer learning, segmentation, on-device inference
-[ OK ] automate    AI insights, KPI-change detection, automated reporting
-[ OK ] ship        Docker, CI/CD, model versioning, Power BI, REST APIs
-[RUN ] learning    LLM agents · Quantum Computing · digital health
-```
+In the summer of 2026 I moved into industry with an internship at Bimba y Lola. I found out that the hard part is not training a model, but having someone use it on Monday.
 
-<p align="center">
-  <img src="assets/pipeline.svg" alt="Data and AI pipeline" width="100%" />
-</p>
+I like to start with the question, not the model. And if something gets done twice by hand, I try to make the third time happen by itself. Now learning about agents, quantum computing and digital health.
 
-## 💼 Experience
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/bands-dark.svg"><img src="assets/bands-light.svg" alt="" width="100%"></picture>
 
-**Data Science & AI Intern, Bimba y Lola** · *June to September 2026* · Project **BIMBAI**
+<img src="assets/charm-bag.svg" align="right" width="175" alt="">
 
-> An end-to-end data and AI solution for business analytics and automated reporting, turning the Digital and BI teams' needs into data and AI products.
+## A summer at Bimba y Lola
 
-- 🧠 **AI components:** natural-language access to business data, automatic insight generation, detection of relevant **KPI changes** and **automated business reporting**.
-- 🏗️ **Data engineering:** layered (medallion) architectures and **ETL/ELT pipelines in Microsoft Fabric** with Python, PySpark and SQL to clean, normalise and integrate business data.
-- 📊 **Analytics:** semantic models, **DAX** measures and interactive **Power BI** dashboards for commercial and digital performance.
-- ☁️ **AI evaluation:** prototyped solutions with **Microsoft Fabric and Azure AI Foundry**, assessing architecture, integration, performance, scalability and cost.
-- ✅ **Governance:** data validation and governance controls for consistency and traceability, with architectures, pipelines and models documented.
+**Internship in the digital data team, in Vigo** · June to September 2026
 
-## 🧠 What I work on
+I worked on BimbAI, a project to ask about business data in plain words and get answers and reports back.
+
+- **Gathering the pieces.** I integrated commercial and digital data with layered pipelines in Microsoft Fabric, using Python, PySpark and SQL.
+- **Stitching them.** I built the semantic model, the DAX measures and a Power BI report, so that every metric always means the same thing.
+- **Letting it talk.** I built AI prototypes: a chat to ask in natural language, reports that write themselves and can be listened to, and alerts for what matters.
+- **Trying finishes.** I compared solutions with Fabric and Azure AI Foundry on architecture, integration, performance, scalability and cost.
+- **Checking the seams.** I added quality checks and documented every part, so that another team could carry the work on.
+
+<sub>The data and the internal details stay at the company. The idea continues in my proposed final degree project.</sub>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/bands-dark.svg"><img src="assets/bands-light.svg" alt="" width="100%"></picture>
+
+## Projects
+
+The website has a full page for each of these projects.
+
+<img src="assets/charm-robot.svg" align="right" width="165" alt="">
+
+### [A robot that looks for litter and reports it](https://lorenzofdo.pages.dev/en/robot/)
+
+It follows a line, stops at obstacles and decides whether what it sees is waste. The AI runs on the robot itself: about 24 ms per image, with no internet needed.
+
+What I learned: *The ultrasonic sensor sees things that are not there. I learned not to trust its first answer.*
+
+Python, TensorFlow Lite, Raspberry Pi 5<br>
+[Interactive page](https://lorenzofdo.pages.dev/en/robot/) · [Code](https://github.com/lorenzofdo/robot-Picar-X)
+
+<br clear="both">
+
+<img src="assets/charm-talk.svg" align="right" width="165" alt="">
+
+### [Understanding a tweet in two languages](https://lorenzofdo.pages.dev/en/tuits/)
+
+I compared everything from the simplest baseline to a fine-tuned transformer, in Spanish and English, to tell whether a tweet is positive, negative or neutral. That is 75 saved runs, all on the same tests.
+
+What I learned: *Knowing that the big model wins is not enough. You have to measure by how much.*
+
+PyTorch, Transformers, XLM-T<br>
+[Interactive page](https://lorenzofdo.pages.dev/en/tuits/) · [Code](https://github.com/lorenzofdo/multilingual-tweet-sentiment-xlmt)
+
+<br clear="both">
+
+<img src="assets/charm-parcel.svg" align="right" width="165" alt="">
+
+### [Seeing a bad review coming](https://lorenzofdo.pages.dev/en/olist/)
+
+Before an order ships, can you tell if it will end badly? Checking the riskiest 10% finds 21.8% of the bad reviews. That is more than double what chance would find.
+
+What I learned: *My model was seeing the future. I fixed it, the score dropped a little, and now I believe it.*
+
+CatBoost, LightGBM, Streamlit<br>
+[Interactive page](https://lorenzofdo.pages.dev/en/olist/) · [Code](https://github.com/lorenzofdo/olist-bad-review-prediction)
+
+<br clear="both">
+
+<img src="assets/charm-bulb.svg" align="right" width="165" alt="">
+
+### [Is anyone in the room?](https://lorenzofdo.pages.dev/en/sala/)
+
+Sensors send data non-stop and the system answers right away. Kafka carries it, Spark processes it, and a model trained on a million records decides. Light accounts for 82.5% of the decision.
+
+What I learned: *99.78% accuracy. Too good: the data was synthetic. What matters here is the system.*
+
+Kafka, Spark, Docker<br>
+[Interactive page](https://lorenzofdo.pages.dev/en/sala/) · [Code](https://github.com/lorenzofdo/room-occupancy-streaming-prediction)
+
+<br clear="both">
+
+<img src="assets/charm-horse.svg" align="right" width="165" alt="">
+
+### [Horse or human](https://lorenzofdo.pages.dev/en/caballo/)
+
+Neural networks built from scratch against networks that had already seen millions of photos. With only 822 images to learn from, previous experience won easily.
+
+What I learned: *Two of my three networks ended up giving the same answer every time.*
+
+TensorFlow, Keras, Grad-CAM<br>
+[Interactive page](https://lorenzofdo.pages.dev/en/caballo/) · [Code](https://github.com/lorenzofdo/horse-vs-human-cnn-transfer-learning)
+
+<br clear="both">
+
+<img src="assets/charm-network.svg" align="right" width="165" alt="">
+
+### [Six services and one order](https://lorenzofdo.pages.dev/en/tienda/)
+
+An online shop split into six independent pieces. Each one does its part, publishes a message and moves on. If a payment fails, the order finds out without anyone having to call anyone.
+
+What I learned: *They barely talk to each other. That is why it works.*
+
+Node.js, RabbitMQ, Kubernetes<br>
+[Interactive page](https://lorenzofdo.pages.dev/en/tienda/) · [Code](https://github.com/lorenzofdo/cloud-native-ecommerce-microservices)
+
+<br clear="both">
+
+<img src="assets/charm-key.svg" align="right" width="165" alt="">
+
+### [Who is going to cancel?](https://lorenzofdo.pages.dev/en/hoteles/)
+
+A late cancellation leaves the room empty. The model flags who may cancel within 30 days of arriving, even in hotels it has never seen. One in three of its flags is right.
+
+What I learned: *Mixing bookings from one hotel inflates the score. So I hide whole hotels.*
+
+XGBoost, SHAP, Docker<br>
+[Interactive page](https://lorenzofdo.pages.dev/en/hoteles/) · [Code](https://github.com/lorenzofdo/hotel-cancellation-prediction-xgboost)
+
+<br clear="both">
+
+## I have also made these
 
 | | |
-|---|---|
-| **🤖 Applied AI & automation**<br/>Natural-language access to data, insight generation, automated reporting and alerting, AI prototyping on Azure AI Foundry. | **📈 Machine learning**<br/>Classification, regression, clustering, gradient boosting, time series, feature engineering and model evaluation. |
-| **🧬 Deep learning & computer vision**<br/>Neural networks and transformers; image classification with CNNs and transfer learning (VGG16, EfficientNet, MobileNetV2), medical image segmentation, OpenCV, Grad-CAM explainability and INT8 models running on-device. | **⚙️ Data engineering & MLOps**<br/>Microsoft Fabric, ETL/ELT, Kafka and Spark streaming, Docker, CI/CD, reproducible pipelines and model versioning. |
+|:-:|---|
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-orange-dark.svg"><img src="assets/icon-orange-light.svg" alt="" width="64"></picture> | [**Sorting fruit without neural networks**](https://github.com/lorenzofdo/fruit-classification-classical-cv)<br>Classical vision with 97.3% accuracy. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-heartbeat-dark.svg"><img src="assets/icon-heartbeat-light.svg" alt="" width="64"></picture> | [**Separating shapes in X-rays**](https://github.com/lorenzofdo/watershed-medical-image-segmentation)<br>An algorithm that floods the image as if it were a valley. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-credit-card-dark.svg"><img src="assets/icon-credit-card-light.svg" alt="" width="64"></picture> | [**Card fraud**](https://github.com/lorenzofdo/credit-card-fraud-dbscan)<br>Finding what is odd when nobody tells you what odd looks like. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-chart-line-up-dark.svg"><img src="assets/icon-chart-line-up-light.svg" alt="" width="64"></picture> | [**Stock market data**](https://github.com/lorenzofdo/stock-market-data-scraping)<br>Collecting, joining and ranking US stock data. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-game-controller-dark.svg"><img src="assets/icon-game-controller-light.svg" alt="" width="64"></picture> | [**GameStation**](https://github.com/lorenzofdo/gamestation-mongodb-analytics)<br>A complete web app with React, Flask and MongoDB. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-graduation-cap-dark.svg"><img src="assets/icon-graduation-cap-light.svg" alt="" width="64"></picture> | [**Learning platform**](https://github.com/lorenzofdo/educational-platform-fullstack)<br>Users, courses and permissions with FastAPI, Flask and SQL. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-function-dark.svg"><img src="assets/icon-function-light.svg" alt="" width="64"></picture> | [**Regression from the ground up**](https://github.com/lorenzofdo/regression-models-academic-notebook)<br>Gradient descent and regularisation, step by step. |
 
-## ⭐ Featured projects
+## Toolbox and studies
 
-| Project | What it shows | Stack |
-|---|---|---|
-| [**Multilingual tweet sentiment with XLM-T**](https://github.com/lorenzofdo/multilingual-tweet-sentiment-xlmt) | Baselines → TF-IDF → multilingual embeddings → **fine-tuned XLM-T** on Spanish/English tweets, with cross-lingual transfer and paired bootstrap tests (macro-F1 0.687 ES / 0.680 EN) | PyTorch · Transformers · Sentence-Transformers |
-| [**Edge-AI waste-inspection robot**](https://github.com/lorenzofdo/robot-Picar-X) | Final Robotics project: on-device **INT8 MobileNetV2** waste classifier, multimodal API and a web panel on a Raspberry Pi 5, with tests and CI | TFLite · Raspberry Pi · Python |
-| [**Olist bad review prediction**](https://github.com/lorenzofdo/olist-bad-review-prediction) | **Leakage-aware** ML at order approval, profit-based threshold and a **Streamlit** dashboard: the top 10 % riskiest orders capture 21.8 % of bad reviews | CatBoost · LightGBM · Streamlit |
-| [**Real-time room occupancy**](https://github.com/lorenzofdo/room-occupancy-streaming-prediction) | Random Forest on 1M IoT records served in **real time** with Kafka + Spark Structured Streaming and a live dashboard | Kafka · Spark · Docker |
-| [**Horse vs human: CNN & transfer learning**](https://github.com/lorenzofdo/horse-vs-human-cnn-transfer-learning) | CNN from scratch vs. VGG16 / EfficientNet, **Grad-CAM** interpretability and cost-sensitive threshold tuning | TensorFlow · Keras |
-| [**Cloud-native e-commerce microservices**](https://github.com/lorenzofdo/cloud-native-ecommerce-microservices) | Six event-driven services with a RabbitMQ saga, **Kubernetes** manifests with autoscaling, Prometheus/Grafana and CI/CD | Node.js · RabbitMQ · Kubernetes |
+**Modelling**<br>PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, CatBoost, LightGBM, Transformers, OpenCV
 
-<details>
-<summary><b>More projects</b></summary>
-<br/>
+**Data**<br>Python, SQL, PySpark, Spark, Kafka, Microsoft Fabric, Power BI, DAX
 
-| Area | Project | What it does |
-|---|---|---|
-| 📈 Machine Learning | [hotel-cancellation-prediction-xgboost](https://github.com/lorenzofdo/hotel-cancellation-prediction-xgboost) | Supervised pipeline with feature engineering, cross-validation and **Dockerized** XGBoost inference |
-| 🍎 Computer Vision | [fruit-classification-classical-cv](https://github.com/lorenzofdo/fruit-classification-classical-cv) | HOG, bag of visual words and MobileNetV2 for fruit classification; HOG + SVM reaches 97.3 % accuracy |
-| 🩻 Computer Vision | [watershed-medical-image-segmentation](https://github.com/lorenzofdo/watershed-medical-image-segmentation) | Watershed segmentation of chest X-rays compared with Otsu, adaptive thresholding, Canny and K-Means |
-| 🔎 Anomaly detection | [credit-card-fraud-dbscan](https://github.com/lorenzofdo/credit-card-fraud-dbscan) | Unsupervised fraud detection comparing K-Means, hierarchical clustering and a tuned DBSCAN |
-| 🗂️ Data Engineering | [stock-market-data-scraping](https://github.com/lorenzofdo/stock-market-data-scraping) | Scraping, integration and ranking of U.S. stock-market data |
-| 🌐 Full-stack | [gamestation-mongodb-analytics](https://github.com/lorenzofdo/gamestation-mongodb-analytics) | React + Flask + MongoDB Atlas, JWT auth and aggregation analytics |
-| 🌐 Full-stack | [educational-platform-fullstack](https://github.com/lorenzofdo/educational-platform-fullstack) | FastAPI / Flask + SQL with role-based access |
-| 📐 Foundations | [regression-models-academic-notebook](https://github.com/lorenzofdo/regression-models-academic-notebook) | Linear and logistic regression, gradient descent and regularization from the ground up |
+**Getting it live**<br>Docker, Kubernetes, CI/CD, FastAPI, REST APIs, PostgreSQL, MongoDB, Azure AI Foundry
 
-</details>
+**Degree**<br>Data Science and AI Engineering, Universidad Alfonso X el Sabio (2023–2027). Before that, Telecommunications Engineering, Universidad Politécnica de Madrid (2021–2023)
 
-## 🛠️ Toolbox
+**Languages**<br>Native Spanish, B2 English
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,docker,kubernetes,githubactions,kafka,fastapi,postgres,mongodb,azure,git,linux&perline=15" alt="Tech stack" />
-</p>
+## Activity on GitHub
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Microsoft%20Fabric-1f2937?style=flat-square&logo=microsoft&logoColor=0078D4" />
-  <img src="https://img.shields.io/badge/Power%20BI-1f2937?style=flat-square&logo=powerbi&logoColor=F2C811" />
-  <img src="https://img.shields.io/badge/PySpark-1f2937?style=flat-square&logo=apachespark&logoColor=E25A1C" />
-  <img src="https://img.shields.io/badge/Azure%20AI%20Foundry-1f2937?style=flat-square&logo=microsoftazure&logoColor=0078D4" />
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-dark.svg"><img src="profile-3d-contrib/profile-light.svg" alt="3D graph of my contributions" width="100%"></picture>
 
-## 🧭 How I like to work
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile-snake/snake-dark.svg"><img src="profile-snake/snake-light.svg" alt="Snake eating my contributions" width="100%"></picture>
 
-- **Start from the business question.** Each model, pipeline or dashboard has to answer something someone actually needs.
-- **Automate the boring parts.** If a report or a check is done twice by hand, it should become a pipeline.
-- **Make it traceable.** Validation, governance, versioning and tests, so others can trust and reuse the work.
+<sub>The graph and the snake are redrawn every day by a GitHub Action.</sub>
 
-## 📊 GitHub activity
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/bands-dark.svg"><img src="assets/bands-light.svg" alt="" width="100%"></picture>
 
-<p align="center">
-  <img src="profile-3d-contrib/profile-night-green.svg" alt="3D contribution graph" width="100%" />
-</p>
+<p align="center"><a href="https://lorenzofdo.pages.dev/en/">lorenzofdo.pages.dev</a> · <a href="https://www.linkedin.com/in/lorenzo-ferrer-de-oya">LinkedIn</a><br><sub>Made with curiosity in Madrid.</sub></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-snake/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile-snake/snake-light.svg" />
-  <img alt="Snake eating my contributions" src="profile-snake/snake-dark.svg" width="100%" />
-</picture>
-
-<sub>The 3D graph and the snake are regenerated every day by a GitHub Action.</sub>
-
----
-
-<p align="center">
-  <sub>⚙️ Built with curiosity in Madrid · thanks for stopping by</sub>
-</p>
+<p align="center"><sub>The chain is inspired by <a href="https://amitchdesign.com">amitchdesign.com</a>, by Amit Peretz. Icons: Phosphor. Typeface: Apfel Grotezk. In dark mode the mask is fan art of Doctor Doom (Marvel), and the cap carries the New York Yankees logo; both belong to their owners.</sub></p>

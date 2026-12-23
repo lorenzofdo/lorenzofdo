@@ -23,19 +23,27 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - name: 3D contribution graph
+      - name: 3D contribution graph (light)
         uses: yoshi389111/github-profile-3d-contrib@latest
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d-light.json
+
+      - name: 3D contribution graph (dark)
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d-dark.json
 
       - name: Contribution snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            profile-snake/snake-light.svg
-            profile-snake/snake-dark.svg?palette=github-dark
+            profile-snake/snake-light.svg?color_snake=#0e0e10&color_dots=#e6e6e2,#ffd27a,#ff9a2f,#f0402f,#7a35d6
+            profile-snake/snake-dark.svg?color_snake=#f1f1ee&color_dots=#2a2a2e,#7a35d6,#c4245f,#f0402f,#ffb648
 
       - name: Commit generated images
         run: |
