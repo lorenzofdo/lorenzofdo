@@ -167,4 +167,4 @@ XGBoost, SHAP, Docker<br>
 
 <p align="center"><a href="https://lorenzofdo.pages.dev/">lorenzofdo.pages.dev</a> · <a href="https://www.linkedin.com/in/lorenzo-ferrer-de-oya">LinkedIn</a><br><sub>Hecho con curiosidad en Madrid.</sub></p>
 
-<p align="center"><sub>La cadena se inspira en <a href="https://amitchdesign.com">amitchdesign.com</a>, de Amit Peretz. Iconos: Phosphor. Letra: Apfel Grotezk. En modo oscuro la máscara es fan art de Doctor Doom (Marvel) y la gorra lleva el logo de los New York Yankees; ambos son de sus dueños.</sub></p>
+<p align="center"><sub>La cadena se inspira en <a href="https://amitchdesign.com">amitchdesign.com</a>, de Amit Peretz. Iconos: Phosphor. Letra: Apfel Grotezk. La gorra lleva el logo de los New York Yankees, que es de su dueño.</sub></p>

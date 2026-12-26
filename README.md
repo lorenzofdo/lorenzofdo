@@ -167,4 +167,4 @@ XGBoost, SHAP, Docker<br>
 
 <p align="center"><a href="https://lorenzofdo.pages.dev/en/">lorenzofdo.pages.dev</a> · <a href="https://www.linkedin.com/in/lorenzo-ferrer-de-oya">LinkedIn</a><br><sub>Made with curiosity in Madrid.</sub></p>
 
-<p align="center"><sub>The chain is inspired by <a href="https://amitchdesign.com">amitchdesign.com</a>, by Amit Peretz. Icons: Phosphor. Typeface: Apfel Grotezk. In dark mode the mask is fan art of Doctor Doom (Marvel), and the cap carries the New York Yankees logo; both belong to their owners.</sub></p>
+<p align="center"><sub>The chain is inspired by <a href="https://amitchdesign.com">amitchdesign.com</a>, by Amit Peretz. Icons: Phosphor. Typeface: Apfel Grotezk. The cap carries the New York Yankees logo, which belongs to its owner.</sub></p>
